@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenStudy Focus</string>
+    <string name="a11y_service_name">OpenStudy Focus app blocker</string>
+    <string name="a11y_service_description">Checks which app is in the foreground so OpenStudy Focus can block the apps you selected while a focus session runs. It reads only package names — never screen text, keystrokes, clicks or screenshots — and never sends any data off your device. Blocking stops if you or Android disables this service.</string>
+</resources>

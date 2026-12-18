@@ -1,0 +1,27 @@
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild
+.cxx/
+.kotlin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs and keys (never commit)
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+
+# Source packaging output
+dist/
+
+# Logs
+*.log
